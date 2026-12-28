@@ -2219,7 +2219,7 @@ export default function Home() {
                   data-design-text-token={"headline-md"}
                   className={"font-headline text-headline-md text-light-on-surface uppercase border-b border-light-outline-variant pb-gutter-xs"}
                 >
-                  tuesday 12 January 2027
+                  Tuesday, 12 January 2027
                 </h3>
 
                 <div className={"flex flex-col gap-gutter-sm"}>
@@ -2249,7 +2249,7 @@ export default function Home() {
                   data-design-text-token={"headline-md"}
                   className={"font-headline text-headline-md text-light-on-surface uppercase border-b border-light-outline-variant pb-gutter-xs"}
                 >
-                  WEDNESDAY 13 January 2027
+                  WEDNESDAY, 13 January 2027
                 </h3>
 
                 <div className={"flex flex-col gap-gutter-sm"}>
@@ -2375,7 +2375,7 @@ export default function Home() {
                   data-design-text-token={"headline-md"}
                   className={"font-headline text-headline-md text-light-on-surface uppercase border-b border-light-outline-variant pb-gutter-xs"}
                 >
-                  Friday 15 January 2027
+                  Friday, 15 January 2027
                 </h3>
 
                 <div className={"flex flex-col gap-gutter-sm"}>
@@ -2447,7 +2447,7 @@ export default function Home() {
                   data-design-text-token={"headline-md"}
                   className={"font-headline text-headline-md text-light-on-surface uppercase border-b border-light-outline-variant pb-gutter-xs"}
                 >
-                  SATURDAY 16 January 2027
+                  SATURDAY, 16 January 2027
                 </h3>
 
              
@@ -2518,7 +2518,7 @@ export default function Home() {
                   data-design-text-token={"headline-md"}
                   className={"font-headline text-headline-md text-light-on-surface uppercase border-b border-light-outline-variant pb-gutter-xs"}
                 >
-                  SUNDAY 17 January 2027
+                  SUNDAY, 17 January 2027
                 </h3>
 
              
