@@ -2303,7 +2303,7 @@ export default function Home() {
                       19:30
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Last Match Connence.
+                      Day 1 : Last Match Commence
                     </span>
                   </div>
                 </div>
@@ -2315,7 +2315,7 @@ export default function Home() {
                   data-design-text-token={"headline-md"}
                   className={"font-headline text-headline-md text-light-on-surface uppercase border-b border-light-outline-variant pb-gutter-xs"}
                 >
-                  THURSDAY 14 January 2027
+                  THURSDAY, 14 January 2027
                 </h3>
 
                 <div className={"flex flex-col gap-gutter-sm"}>
@@ -2360,7 +2360,7 @@ export default function Home() {
                       19:30
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Last Match Connence Of Day 2.
+                      Day 2 : Last Match Commence
                     </span>
                   </div>
 
@@ -2408,7 +2408,9 @@ export default function Home() {
                     </span>
                   </div>
 
-                  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+              
+
+  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
                       13:00 - 14:00
                     </span>
@@ -2416,13 +2418,21 @@ export default function Home() {
                       Lunch For Players
                     </span>
                   </div>
+    <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      18:30
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      40+/55+ Doubles
+                    </span>
+                  </div>
 
                       <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      19:30
+                      20:30
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Last Match Connence Of Day 3.
+                            Day 3 : Last Match Commence
                     </span>
                   </div>
 
@@ -2479,13 +2489,21 @@ export default function Home() {
                       Lunch For Players
                     </span>
                   </div>
+                    <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      18:30
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      40+/55+ Doubles
+                    </span>
+                  </div>
 
                       <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      20:00
+                      20:30
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Last Match Commence Of Day 4.
+                            Day 4 : Last Match Commence
                     </span>
                   </div>
 
@@ -2546,8 +2564,23 @@ export default function Home() {
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
                       13:00
                     </span>
+
+                      <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+           Final Match/es commence
+                    </span>
+
+
+
+               
+                  </div>
+
+
+ <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+
+    
+                  
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-               Following the finals, a Special Interaction Session with Mr. Dragan Bukumirovic will be organised, featuring on-court tennis drills, followed by an interactive Parent–Player Engagement Session.
+                  Following the finals, a Special Interaction Session with Mr. Dragan Bukumirovic will be organised, featuring on-court tennis drills, followed by an interactive Parent–Player Engagement Session.
 
 The detailed schedule for these sessions, along with the Sports Presentation Ceremony, will be confirmed separately.
 
@@ -2555,8 +2588,9 @@ The programme will conclude with High Tea for all invited guests, players, paren
                     </span>
                   </div>
 
-
   <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+
+    
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
                       Note : 
                     </span>
