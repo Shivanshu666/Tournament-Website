@@ -2267,7 +2267,7 @@ export default function Home() {
                       07:00
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Welcome Announcement, Kizuna Address &amp; National Anthem
+                      Welcome Announcement &amp; National Anthem
                     </span>
                   </div>
 
@@ -2580,37 +2580,57 @@ export default function Home() {
     
                   
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                  Following the finals, a Special Interaction Session with Mr. Dragan Bukumirovic will be organised, featuring on-court tennis drills, followed by an interactive Parent–Player Engagement Session.
+                  Following the finals, a Special Interaction Session with <strong>Mr. Dragan Bukumirovic</strong> will be organised, featuring on-court tennis drills, followed by an interactive Parent–Player Engagement Session.
 
 The detailed schedule for these sessions, along with the Sports Presentation Ceremony, will be confirmed separately.
 
 The programme will conclude with High Tea for all invited guests, players, parents and participants.
                     </span>
                   </div>
-
-  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
-
-    
-                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      Note : 
-                    </span>
-                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                     This is a tentative match schedule prepared for planning purposes. The schedule for positional and placement matches will be finalised after reviewing the total number of entries received in each category.
-
-The court allocation for each category is also subject to change, depending on scheduling requirements and tournament operations. Any changes will be communicated accordingly.
-                    </span>
-                  </div>
-             
-
-
-
                 </div>
               </div>
 
             </div>
+            
           </section>
 
+{/* ===== Separate Note / Disclaimer Section ===== */}
+<section
+  id={"schedule-note"}
+  className={"py-section max-w-7xl mx-auto px-gutter-md md:px-page-margin scroll-mt-[96px]"}
+>
+  <div
+    className={
+      "relative p-gutter-md pl-gutter-lg rounded-md " +
+      "bg-red-50 border border-red-200 border-l-4 border-l-red-500 " +
+      "flex flex-col sm:flex-row sm:items-start gap-gutter-sm sm:gap-gutter-lg " +
+      "shadow-[0_4px_20px_-12px_rgba(239,68,68,0.35)]"
+    }
+  >
+    {/* Icon + label */}
+    <span
+      className={
+        "inline-flex items-center gap-1.5 shrink-0 sm:w-40 " +
+        "font-mono text-mono-sm md:text-title-md font-semibold text-red-600 tabular-nums"
+      }
+    >
+      <span className={"material-symbols-outlined text-title-md leading-none"} aria-hidden={"true"}>
+        info
+      </span>
+      Note :
+    </span>
 
+    {/* Body text (unchanged) */}
+    <span
+      data-design-text-token={"body-md"}
+      className={"font-body text-body-md text-light-on-surface leading-relaxed"}
+    >
+      This is a tentative match schedule prepared for planning purposes. The schedule for positional and placement matches will be finalised after reviewing the total number of entries received in each category.
+
+      The court allocation for each category is also subject to change, depending on scheduling requirements and tournament operations. Any changes will be communicated accordingly.
+    </span>
+  </div>
+</section>
 {/* /////////////////// */}
 
 {/*///// Special Attraction ///// */}
