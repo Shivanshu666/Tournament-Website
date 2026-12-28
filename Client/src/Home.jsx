@@ -47,11 +47,11 @@ const NAV_SECTIONS = [
    TOURNAMENT CATEGORIES DATA
    ============================================================ */
 const JUNIOR_CATEGORIES = [
-  { age: "8",  nickname: "Tiny Todd's",       discipline: "Boys & Girls", extra: "Red Series" },
-  { age: "10", nickname: "Next Generation",   discipline: "Boys & Girls" },
-  { age: "12", nickname: "Green Arrows",      discipline: "Boys & Girls" },
-  { age: "14", nickname: "Junior Performance", discipline: "Boys & Girls" },
-  { age: "18", nickname: "Challengers",       discipline: "Boys & Girls" },
+  { age: "8",  nickname: "Tiny Todd's",       discipline: "Boys & Girls", extra: "Red Ball" },
+  { age: "10", nickname: "Next Generation",   discipline: "Boys & Girls", extra: "Orange Ball" },
+  { age: "12", nickname: "Green Arrows",      discipline: "Boys & Girls", extra: "Green Ball" },
+  { age: "14", nickname: "Junior Performance", discipline: "Boys & Girls", extra: "Yellow Ball" },
+  { age: "18", nickname: "Challengers",       discipline: "Boys & Girls", extra: "Yellow Ball" },
 ];
 
 const SENIOR_CATEGORIES = [
@@ -60,6 +60,13 @@ const SENIOR_CATEGORIES = [
   { title: "40+ Doubles Open",   icon: "group",           type: "Doubles", age: "40+" },
   { title: "55+ Doubles Open",   icon: "group",           type: "Doubles", age: "55+" },
 ];
+const BALL_COLORS = {
+  "Red Ball":    { bg: "bg-red-50",    border: "border-red-300",    text: "text-red-600" },
+  "Orange Ball": { bg: "bg-orange-50", border: "border-orange-300", text: "text-orange-600" },
+  "Green Ball":  { bg: "bg-green-50",  border: "border-green-300",  text: "text-green-600" },
+  "Yellow Ball": { bg: "bg-yellow-50", border: "border-yellow-300", text: "text-yellow-700" },
+};
+
 
 /* ============================================================
    TOURNAMENT EXPERIENCE – TAKEAWAYS DATA
@@ -734,7 +741,7 @@ export default function Home() {
         data-design-text-token={"body-lg"}
         className={"font-body text-body-lg text-light-on-primary-container max-w-prose text-pretty"}
       >
-        Presented in association with the District Durg – Bhilai Tennis Association and Serve For Life Welfare Foundation, Bhilai.
+        In association with the District Durg – Bhilai Tennis Association (DDBTA) and Serve For Life Welfare Foundation, Bhilai.
       </p>
 
       {/* ============================================================
@@ -1146,104 +1153,85 @@ export default function Home() {
   </div>
 </section>
 
-          <section id={"kizuna"} className={"py-section max-w-7xl mx-auto px-gutter-md md:px-page-margin scroll-mt-[96px]"}>
-            <div className={"grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start"}>
-              <div className={"lg:col-span-7 flex flex-col gap-gutter-xl"}>
-                <div className={"flex flex-col gap-gutter-md"}>
-                  <div className={"flex items-center gap-gutter-sm"}>
-                    <span className={"material-symbols-outlined text-light-secondary text-title-xxl"} aria-hidden={"true"}>
-                      handshake
-                    </span>
-                    <span data-design-text-token={"label-sm"} className={"font-label font-bold text-label-md uppercase text-light-secondary"}>
-                      Kizuna (絆) – Together in Sport
-                    </span>
-                  </div>
-                  <h2
-                    data-design-text-token={"display-md"}
-                    className={"font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance"}
-                  >
-                    Building Bonds Across Academies, Families and Nations
-                  </h2>
-                  <p
-                    data-design-text-token={"body-lg"}
-                    className={"font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty"}
-                  >
-                   <span className="font-bold">KIZUNA (絆)</span> is a Japanese word representing connection, bonds, unity and togetherness.
+         <section id={"kizuna"} className={"py-section max-w-7xl mx-auto px-gutter-md md:px-page-margin scroll-mt-[96px]"}>
+  <div className={"grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch"}>
+    <div className={"lg:col-span-7 flex flex-col gap-gutter-xl"}>
+      <div className={"flex flex-col gap-gutter-md"}>
+        <div className={"flex items-center gap-gutter-sm"}>
+          <span className={"material-symbols-outlined text-light-secondary text-title-xxl"} aria-hidden={"true"}>
+            handshake
+          </span>
+          <span data-design-text-token={"label-sm"} className={"font-label font-bold text-label-md uppercase text-light-secondary"}>
+            Kizuna (絆) – Together in Sport
+          </span>
+        </div>
+        <h2
+          data-design-text-token={"display-md"}
+          className={"font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance"}
+        >
+          Building Bonds Across Academies, Families and Nations
+        </h2>
+        <p
+          data-design-text-token={"body-lg"}
+          className={"font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty"}
+        >
+          <span className="font-bold">KIZUNA (絆)</span> is a Japanese word representing connection, bonds, unity and togetherness.
 
-It reflects the power of sport to bring players, families, communities and nations together through a shared love of tennis. Beyond the competition, KIZUNA celebrates the relationships, experiences and shared values that make sport meaningful.
-                  </p>
-                </div>
+          It reflects the power of sport to bring players, families, communities and nations together through a shared love of tennis. Beyond the competition, KIZUNA celebrates the relationships, experiences and shared values that make sport meaningful.
+        </p>
+      </div>
 
-                <div className={"p-gutter-xl rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-md"}>
-                  <span data-design-text-token={"label-sm"} className={"font-label text-label-sm uppercase text-light-tertiary"}>
-                    Championship Theme
-                  </span>
-                  <h3 data-design-text-token={"headline-lg"} className={"font-headline text-headline-lg text-light-on-surface"}>
-                    The Champions Within
-                  </h3>
-                  <p data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface-variant text-pretty"}>
-                    Being a champion is about much more than winning trophies. It is about believing in yourself, embracing challenges, learning from setbacks, and finding the courage to keep moving forward.
-                  </p>
-                  <p data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface-variant text-pretty"}>
-                    Every player who steps onto the court carries a unique journey, dream and aspiration. This championship is an opportunity to showcase talent, challenge personal limits and celebrate the spirit of the game. <br /> <br />
+      <div className={"p-gutter-xl rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-md"}>
+        <span data-design-text-token={"label-sm"} className={"font-label text-label-sm uppercase text-light-tertiary"}>
+          Championship Theme
+        </span>
+        <h3 data-design-text-token={"headline-lg"} className={"font-headline text-headline-lg text-light-on-surface"}>
+          The Champions Within
+        </h3>
+        <p data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface-variant text-pretty"}>
+          Being a champion is about much more than winning trophies. It is about believing in yourself, embracing challenges, learning from setbacks, and finding the courage to keep moving forward.
+        </p>
+        <p data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface-variant text-pretty"}>
+          Every player who steps onto the court carries a unique journey, dream and aspiration. This championship is an opportunity to showcase talent, challenge personal limits and celebrate the spirit of the game. <br /> <br />
 
-We encourage players to compete with confidence, give their best and respect the game, their opponents and officials. We invite coaches and parents to celebrate not only victories, but also the effort, commitment, discipline and courage behind every performance.
-                  </p>
-                </div>
-              </div>
+          We encourage players to compete with confidence, give their best and respect the game, their opponents and officials. We invite coaches and parents to celebrate not only victories, but also the effort, commitment, discipline and courage behind every performance.
+        </p>
+      </div>
+    </div>
 
-              <div className={"lg:col-span-5 flex flex-col gap-gutter-lg"}>
-                <article
-                  data-component-id={"card-elevated"}
-                  data-component-type={"card"}
-                  data-component-variant={"elevated"}
-                  className={"rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm"}
-                >
-                  <div className={"h-64 overflow-hidden"}>
-                    <img
-                      src={"/images/G24.jpeg"}
-                      alt={"Tennis players shaking hands warmly at the net after a match in golden hour light"}
-                      className={"w-full h-full object-cover"}
-                    />
-                  </div>
-                  <div className={"p-gutter-lg flex flex-col gap-gutter-xs"}>
-                    <span data-design-text-token={"label-sm"} className={"font-label text-label-sm uppercase text-light-secondary"}>
-                      A Celebration of Tennis &amp; Community
-                    </span>
-                    <h3 data-design-text-token={"title-lg"} className={"font-headline text-title-lg text-light-on-surface"}>
-                      Schools, Clubs &amp; Academies Across Chhattisgarh
-                    </h3>
-                    <p data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface-variant"}>
-                      Every participant becomes an ambassador for respect, sportsmanship, and fair play.
-                    </p>
-                  </div>
-                </article>
+    <div className={"lg:col-span-5 flex flex-col gap-gutter-lg"}>
+      <article
+        data-component-id={"card-elevated"}
+        data-component-type={"card"}
+        data-component-variant={"elevated"}
+        className={"flex-1 flex flex-col rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm"}
+      >
+        <div className={"flex-1 min-h-[16rem] overflow-hidden"}>
+          <img
+            src={"/images/G24.jpeg"}
+            alt={"Tennis players shaking hands warmly at the net after a match in golden hour light"}
+            className={"w-full h-full object-cover"}
+          />
+        </div>
+      </article>
 
-                <article
-                  data-component-id={"card-elevated"}
-                  data-component-type={"card"}
-                  data-component-variant={"elevated"}
-                  className={"rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm"}
-                >
-                  <div className={"h-48 overflow-hidden"}>
-                    <img
-                      src={"/images/G25.jpg"}
-                      alt={"Tennis player serving on a royal blue hardcourt"}
-                      className={"w-full h-full object-cover"}
-                    />
-                  </div>
-                  <div className={"p-gutter-lg flex flex-col gap-gutter-xs"}>
-                    <span data-design-text-token={"label-sm"} className={"font-label text-label-sm uppercase text-light-tertiary"}>
-                      Championship Standard
-                    </span>
-                    <h3 data-design-text-token={"title-md"} className={"font-title text-title-md text-light-on-surface"}>
-                      Professionally Organised State Competition
-                    </h3>
-                  </div>
-                </article>
-              </div>
-            </div>
-          </section>
+      <article
+        data-component-id={"card-elevated"}
+        data-component-type={"card"}
+        data-component-variant={"elevated"}
+        className={"flex-1 flex flex-col rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm"}
+      >
+        <div className={"flex-1 min-h-[16rem] overflow-hidden"}>
+          <img
+            src={"/images/G25.jpg"}
+            alt={"Tennis player serving on a royal blue hardcourt"}
+            className={"w-full h-full object-cover"}
+          />
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
 
          
@@ -1261,7 +1249,7 @@ We encourage players to compete with confidence, give their best and respect the
                     Our Core Values
                   </h2>
                 </div>
-                <p data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container max-w-md"}>
+                <p data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container max-w-xxl"}>
                   These values shape not only the athletes we become, but also the people we aspire to be.
                 </p>
               </div>
@@ -1710,87 +1698,95 @@ We encourage players to compete with confidence, give their best and respect the
         </span>
       </div>
 
-      <div className={"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-sm"}>
-        {JUNIOR_CATEGORIES.map((cat, idx) => (
-          <div
-            key={cat.nickname}
+    <div className={"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-sm"}>
+    {JUNIOR_CATEGORIES.map((cat, idx) => {
+      const ball = BALL_COLORS[cat.extra] || {
+        bg: "bg-gold/10",
+        border: "border-gold/40",
+        text: "text-gold",
+      };
+
+      return (
+        <div
+          key={cat.nickname}
+          className={
+            "group relative flex flex-col p-gutter-md rounded-xl " +
+            "bg-white border border-slate-200 " +
+            "shadow-[0_4px_20px_-8px_rgba(15,23,42,0.08)] " +
+            "hover:border-gold hover:shadow-[0_12px_32px_-12px_rgba(212,175,55,0.35)] " +
+            "hover:-translate-y-1 " +
+            "transition-all duration-300 ease-state-change " +
+            "overflow-hidden"
+          }
+        >
+          <span
+            aria-hidden={"true"}
+            className={"absolute inset-x-0 top-0 h-1"}
+            style={{
+              background: [
+                "linear-gradient(90deg,#3b82f6,#06b6d4)",
+                "linear-gradient(90deg,#10b981,#14b8a6)",
+                "linear-gradient(90deg,#f59e0b,#fb923c)",
+                "linear-gradient(90deg,#8b5cf6,#d946ef)",
+                "linear-gradient(90deg,#f43f5e,#ec4899)"
+              ][idx % 5]
+            }}
+          />
+
+          <div className={"flex items-baseline gap-0.5 mb-gutter-sm"}>
+            <span
+              className={"font-headline text-title-xl leading-none text-slate-400"}
+              style={{ fontSize: "1.25rem" }}
+            >
+              Under
+            </span>
+            <span
+              data-design-text-token={"display-md"}
+              className={"font-headline text-display-md leading-none text-gold tracking-tight"}
+            >
+              {cat.age}
+            </span>
+          </div>
+
+          <h4
+            data-design-text-token={"headline-sm"}
             className={
-              "group relative flex flex-col p-gutter-md rounded-xl " +
-              "bg-white border border-slate-200 " +
-              "shadow-[0_4px_20px_-8px_rgba(15,23,42,0.08)] " +
-              "hover:border-gold hover:shadow-[0_12px_32px_-12px_rgba(212,175,55,0.35)] " +
-              "hover:-translate-y-1 " +
-              "transition-all duration-300 ease-state-change " +
-              "overflow-hidden"
+              "font-headline text-title-md italic font-medium leading-tight " +
+              "text-slate-900 mb-gutter-sm uppercase tracking-wide m-0"
             }
           >
+            {cat.nickname}
+          </h4>
+
+          <div className={"h-px w-full bg-slate-200 mb-gutter-sm"} aria-hidden={"true"} />
+
+          <div className={"flex flex-wrap gap-1 mt-auto"}>
             <span
-              aria-hidden={"true"}
-              className={"absolute inset-x-0 top-0 h-1"}
-              style={{
-                background: [
-                  "linear-gradient(90deg,#3b82f6,#06b6d4)",
-                  "linear-gradient(90deg,#10b981,#14b8a6)",
-                  "linear-gradient(90deg,#f59e0b,#fb923c)",
-                  "linear-gradient(90deg,#8b5cf6,#d946ef)",
-                  "linear-gradient(90deg,#f43f5e,#ec4899)"
-                ][idx % 5]
-              }}
-            />
-
-            <div className={"flex items-baseline gap-0.5 mb-gutter-sm"}>
-              <span
-                className={"font-headline text-title-xl leading-none text-slate-400"}
-                style={{ fontSize: "1.25rem" }}
-              >
-                Under
-              </span>
-              <span
-                data-design-text-token={"display-md"}
-                className={"font-headline text-display-md leading-none text-gold tracking-tight"}
-              >
-                {cat.age}
-              </span>
-            </div>
-
-            <h4
-              data-design-text-token={"headline-sm"}
               className={
-                "font-headline text-title-md italic font-medium leading-tight " +
-                "text-slate-900 mb-gutter-sm uppercase tracking-wide m-0"
+                "inline-flex items-center gap-1 px-gutter-xs py-0.5 rounded-full " +
+                "bg-slate-50 border border-slate-200 " +
+                "font-label text-label-sm text-slate-600"
               }
             >
-              {cat.nickname}
-            </h4>
+              Boys &amp; Girls
+            </span>
 
-            <div className={"h-px w-full bg-slate-200 mb-gutter-sm"} aria-hidden={"true"} />
-
-            <div className={"flex flex-wrap gap-1 mt-auto"}>
+            {cat.extra && (
               <span
                 className={
                   "inline-flex items-center gap-1 px-gutter-xs py-0.5 rounded-full " +
-                  "bg-slate-50 border border-slate-200 " +
-                  "font-label text-label-sm text-slate-600"
+                  `${ball.bg} border ${ball.border} ` +
+                  `font-label text-label-sm font-bold ${ball.text} uppercase tracking-wider`
                 }
               >
-                Boys &amp; Girls
+                {cat.extra}
               </span>
-
-              {cat.extra && (
-                <span
-                  className={
-                    "inline-flex items-center gap-1 px-gutter-xs py-0.5 rounded-full " +
-                    "bg-gold/10 border border-gold/40 " +
-                    "font-label text-label-sm font-bold text-gold uppercase tracking-wider"
-                  }
-                >
-                  {cat.extra}
-                </span>
-              )}
-            </div>
+            )}
           </div>
-        ))}
-      </div>
+        </div>
+      );
+    })}
+  </div>
     </div>
 
     {/* ============================================================
@@ -2779,7 +2775,7 @@ We encourage players to compete with confidence, give their best and respect the
         </div>
 
       </div>
-    </section>
+</section>
         {/* ////// */}
 
                     {/* SPONSORS / SPONSORSHIP SECTION (5 Images) */}
@@ -2799,7 +2795,7 @@ We encourage players to compete with confidence, give their best and respect the
                     data-design-text-token={"display-md"}
                     className={"font-headline text-display-md-mobile md:text-display-md text-light-on-surface"}
                   >
-                    Our Sponsorship Partners
+                    Our Partners
                   </h2>
                 </div>
                 <p data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface-variant max-w-md"}>
@@ -2891,37 +2887,6 @@ We encourage players to compete with confidence, give their best and respect the
 </a>
 
               </div>
-
-              {/* Bottom Partner Banner */}
-              <div className={"p-gutter-xl rounded-lg bg-light-primary-container text-light-on-primary border border-gold/30 flex flex-col md:flex-row md:items-center justify-between gap-gutter-md"}>
-                <div className={"flex flex-col gap-gutter-xs"}>
-                  <span data-design-text-token={"label-sm"} className={"font-label text-label-sm uppercase text-gold"}>
-                    Sponsorship &amp; Collaboration
-                  </span>
-                  <h3 data-design-text-token={"headline-md"} className={"font-headline text-headline-md text-light-on-primary"}>
-                    Partner With FSNL–KONOIKE Tennis Championship
-                  </h3>
-                  <p data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container max-w-2xl"}>
-                    Support grassroots tennis in Bhilai and connect your brand with players, families, and sports enthusiasts across Chhattisgarh.
-                  </p>
-                </div>
-
-                <a
-                  href={"mailto:fsnlkonoiketennis@gmail.com"}
-                  data-component-id={"button-gold"}
-                  data-component-type={"button"}
-                  data-component-variant={"secondary"}
-                  className={"inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-gold text-light-primary hover:bg-gold-bright transition-colors duration-state-change ease-state-change shrink-0"}
-                >
-                  <span className={"material-symbols-outlined text-title-md"} aria-hidden={"true"}>
-                    handshake
-                  </span>
-                  <span data-design-text-token={"label-lg"} className={"font-label text-label-lg uppercase"}>
-                    Become a Sponsor
-                  </span>
-                </a>
-              </div>
-
             </div>
           </section>
 
@@ -3127,7 +3092,8 @@ We encourage players to compete with confidence, give their best and respect the
                       data-design-text-token={"body-md"}
                       className={"font-body text-body-sm md:text-body-md text-light-on-primary-container"}
                     >
-                      DDBTA – Smriti Nagar Tennis Academy, Bhilai
+                      DDBTA – Smriti Nagar Tennis Academy, Bhilai & <br />
+                      Serve For Life Welfare Foundation, Bhilai
                     </span>
                   </div>
                 </div>
@@ -3232,6 +3198,8 @@ We encourage players to compete with confidence, give their best and respect the
             </div>
           </section>
 
+          
+
 
           
         </main>
@@ -3253,7 +3221,7 @@ We encourage players to compete with confidence, give their best and respect the
   />
 </span>
                   <span data-design-text-token={"title-lg"} className={"font-headline text-title-lg text-light-on-primary uppercase"}>
-                    FSNL–KONOIKE 
+                    FSNL–KONOIKE Sport
                   </span>
                 </div>
 
@@ -3271,7 +3239,7 @@ We encourage players to compete with confidence, give their best and respect the
                 </div>
 
                 {/* Follow Us */}
-                <div className={"flex flex-col gap-gutter-xs pt-gutter-xs"}>
+                {/* <div className={"flex flex-col gap-gutter-xs pt-gutter-xs"}>
                   <span data-design-text-token={"label-sm"} className={"font-label text-label-sm uppercase text-gold"}>
                     Follow us on →
                   </span>
@@ -3313,7 +3281,7 @@ We encourage players to compete with confidence, give their best and respect the
                   <span data-design-text-token={"mono-sm"} className={"font-mono text-mono-sm text-light-on-primary-container"}>
                     fsnlkonoiketennis
                   </span>
-                </div>
+                </div> */}
               </div>
 
               {/* Quick Links */}
@@ -3325,23 +3293,17 @@ We encourage players to compete with confidence, give their best and respect the
                   <a href={"#championship-hero"} data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors"}>
                     Home
                   </a>
-                  <a href={"#kizuna"} data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors"}>
-                    About
+                  <a href={"#about-championship"} data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors"}>
+                    About Us
                   </a>
-                  <a href={"#core-values"} data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors"}>
-                    Categories
-                  </a>
-                  <a href={"#schedule"} data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors"}>
-                    Schedule
+                  <a href={"#tournament-details"} data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors"}>
+                    Tournament
                   </a>
                   <a href={"#sponsors"} data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors"}>
-                    Sponsors
+                    Our Partners
                   </a>
-                  <a href={"#gallery"} data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors"}>
-                    Gallery
-                  </a>
-                  <a href={"#academy-entry"} data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors"}>
-                    Contact
+                  <a href={"#Events"} data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors"}>
+                    Events
                   </a>
                 </div>
               </div>
@@ -3367,7 +3329,7 @@ We encourage players to compete with confidence, give their best and respect the
                   <span className={"material-symbols-outlined text-gold text-title-md"} aria-hidden={"true"}>
                     calendar_today
                   </span>
-                  <span>20-21 Dec., 2025</span>
+                  <span>13-17 jan., 2027</span>
                 </span>
               </div>
 
@@ -3383,7 +3345,7 @@ We encourage players to compete with confidence, give their best and respect the
                   © THE FSNL - KONOIKE Invitational Tennis Tournament 2025
                 </span>
                 <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container"}>
-                  Organized by DDBTA – Smriti Nagar Tennis Academy, Bhilai
+                  Organized by DDBTA – Smriti Nagar Tennis Academy, Bhilai & Serve For Life Welfare Foundation, Bhilai
                 </span>
               </div>
 
