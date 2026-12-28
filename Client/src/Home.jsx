@@ -673,7 +673,7 @@ export default function Home() {
   </span>
 
   <span data-design-text-token={"label-lg"} className={"font-label text-label-sm sm:text-label-lg uppercase"}>
-    +919303537600
+    +91-9303537600
   </span>
 </a>
             </div>
