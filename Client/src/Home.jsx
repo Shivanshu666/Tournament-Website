@@ -3339,10 +3339,10 @@ export default function Home() {
                   Tournament
                 </span>
                 <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container"}>
-                  Made with ❤️ by FSNLKonoike Tennis
+                  Made with ❤️ by FSNLKonoike Sport
                 </span>
                 <span data-design-text-token={"mono-sm"} className={"font-mono text-mono-sm text-light-on-primary-container"}>
-                  © THE FSNL - KONOIKE Invitational Tennis Tournament 2025
+                  © THE FSNL - KONOIKE Sport Invitational Tennis Tournament 2025
                 </span>
                 <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container"}>
                   Organized by DDBTA – Smriti Nagar Tennis Academy, Bhilai & Serve For Life Welfare Foundation, Bhilai
