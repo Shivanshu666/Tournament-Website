@@ -673,7 +673,7 @@ export default function Home() {
   </span>
 
   <span data-design-text-token={"label-lg"} className={"font-label text-label-sm sm:text-label-lg uppercase"}>
-    +91-9303537600
+    +91 9303537600
   </span>
 </a>
             </div>
@@ -2203,9 +2203,7 @@ export default function Home() {
 
               {/* Centered Section Header (Same as 2025 Schedule) */}
               <div className={"flex flex-col items-center text-center gap-gutter-sm border-b border-light-outline-variant pb-gutter-lg"}>
-                <span data-design-text-token={"label-sm"} className={"font-label text-label-sm uppercase text-light-secondary"}>
-                  Official Order of Play • 13–17 Jan 2027
-                </span>
+              
                 <h2
                   data-design-text-token={"display-md"}
                   className={"font-headline text-display-md-mobile md:text-display-md text-light-on-surface"}
@@ -2221,37 +2219,37 @@ export default function Home() {
                   data-design-text-token={"headline-md"}
                   className={"font-headline text-headline-md text-light-on-surface uppercase border-b border-light-outline-variant pb-gutter-xs"}
                 >
-                  Wednesday 13 January 2027
+                  tuesday 12 January 2027
                 </h3>
 
                 <div className={"flex flex-col gap-gutter-sm"}>
                   <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      15:00 - 17:00
+                      14:30
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Player Registration, Kit Distribution (T-shirt, Handbook &amp; Food Coupons)
+                      Pre-Event Press Conference, followed by the Official Draw Ceremony.
                     </span>
                   </div>
 
                   <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      18:00
+                     17:00 - 18:00
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Pre-Event Press Conference &amp; Official Draw Ceremony
+                      Player Registration, Kit Distribution (T-shirt, Handbook & Food Coupons)
                     </span>
                   </div>
                 </div>
               </div>
 
-              {/* THURSDAY 14 JANUARY 2027 */}
+              {/* Webnessday 13 JANUARY 2027 */}
               <div className={"flex flex-col gap-gutter-md"}>
                 <h3
                   data-design-text-token={"headline-md"}
                   className={"font-headline text-headline-md text-light-on-surface uppercase border-b border-light-outline-variant pb-gutter-xs"}
                 >
-                  Thursday 14 January 2027
+                  WEDNESDAY 13 January 2027
                 </h3>
 
                 <div className={"flex flex-col gap-gutter-sm"}>
@@ -2275,10 +2273,10 @@ export default function Home() {
 
                   <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      07:30
+                      08:00
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      First Round Matches Commence (Singles &amp; Doubles)
+                      First Round Matches Commence (Singles).
                     </span>
                   </div>
 
@@ -2287,22 +2285,91 @@ export default function Home() {
                       10:00 - 10:30
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Snacks &amp; Refreshments for Players, Coaches &amp; Parents
+                      Snacks &amp; Refreshments for Players.
                     </span>
                   </div>
 
                   <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      11:00 onwards
+                      13:00 - 14:00
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Round of 32 &amp; Round of 16 Match Play Continues
+                      Lunch For Players
+                    </span>
+                  </div>
+
+                      <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      19:30
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      Last Match Connence.
                     </span>
                   </div>
                 </div>
               </div>
 
-              {/* FRIDAY 15 JANUARY 2027 */}
+              {/* 14 JANUARY 2027 */}
+              <div className={"flex flex-col gap-gutter-md"}>
+                <h3
+                  data-design-text-token={"headline-md"}
+                  className={"font-headline text-headline-md text-light-on-surface uppercase border-b border-light-outline-variant pb-gutter-xs"}
+                >
+                  THURSDAY 14 January 2027
+                </h3>
+
+                <div className={"flex flex-col gap-gutter-sm"}>
+                  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      06:30+
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      Players Arrival &amp; Warm-Up
+                    </span>
+                  </div>
+
+                    <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      07:00
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      First Round Matches Commence (Singles).
+                    </span>
+                  </div>
+
+                  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      10:00 - 10:30
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      Snacks &amp; Refreshments for Players.
+                    </span>
+                  </div>
+
+                  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      13:00 - 14:00
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      Lunch For Players
+                    </span>
+                  </div>
+
+                      <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      19:30
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      Last Match Connence Of Day 2.
+                    </span>
+                  </div>
+
+
+
+                </div>
+              </div>
+
+              {/* SATURDAY 16 JANUARY 2027 */}
               <div className={"flex flex-col gap-gutter-md"}>
                 <h3
                   data-design-text-token={"headline-md"}
@@ -2314,69 +2381,53 @@ export default function Home() {
                 <div className={"flex flex-col gap-gutter-sm"}>
                   <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      07:00 onwards
+                      06:30+
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Pre-Quarter &amp; Quarter-Final Matches (Singles &amp; Doubles)
+                      Players Arrival &amp; Warm-Up
+                    </span>
+                  </div>
+
+                  
+
+                    <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      07:00
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      First Round Matches Commence (Singles).
                     </span>
                   </div>
 
                   <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      10:30 - 11:00
+                      10:00 - 10:30
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Mid-Morning Refreshments &amp; Hydration Break
+                      Snacks &amp; Refreshments for Players.
                     </span>
                   </div>
 
                   <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      14:00 onwards
+                      13:00 - 14:00
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Quarter-Finals &amp; Consolation Draw Matches
+                      Lunch For Players
                     </span>
                   </div>
-                </div>
-              </div>
 
-              {/* SATURDAY 16 JANUARY 2027 */}
-              <div className={"flex flex-col gap-gutter-md"}>
-                <h3
-                  data-design-text-token={"headline-md"}
-                  className={"font-headline text-headline-md text-light-on-surface uppercase border-b border-light-outline-variant pb-gutter-xs"}
-                >
-                  Saturday 16 January 2027
-                </h3>
-
-                <div className={"flex flex-col gap-gutter-sm"}>
-                  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                      <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      07:30 onwards
+                      19:30
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Semi-Final Matches (Boys/Girls Singles &amp; Doubles)
+                      Last Match Connence Of Day 3.
                     </span>
                   </div>
 
-                  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
-                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      13:00 onwards
-                    </span>
-                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Mixed Doubles &amp; Academy Team Events
-                    </span>
-                  </div>
 
-                  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
-                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      17:00
-                    </span>
-                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Coaches &amp; Parents Interaction / Kizuna Community Evening
-                    </span>
-                  </div>
+
                 </div>
               </div>
 
@@ -2386,36 +2437,139 @@ export default function Home() {
                   data-design-text-token={"headline-md"}
                   className={"font-headline text-headline-md text-light-on-surface uppercase border-b border-light-outline-variant pb-gutter-xs"}
                 >
-                  Sunday 17 January 2027
+                  SATURDAY 16 January 2027
                 </h3>
 
+             
                 <div className={"flex flex-col gap-gutter-sm"}>
                   <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      08:30 onwards
+                      06:30+
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Championship Finals (Singles &amp; Doubles)
+                      Players Arrival &amp; Warm-Up
+                    </span>
+                  </div>
+
+                  
+
+                    <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      07:00
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      First Round Matches Commence (Singles).
                     </span>
                   </div>
 
                   <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      15:30
+                      10:00 - 10:30
                     </span>
                     <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
-                      Special Guest &amp; Dignitary Arrival / Exhibition Rally
+                      Snacks &amp; Refreshments for Players.
                     </span>
                   </div>
 
-                  <div className={"p-gutter-md rounded-md bg-light-primary-container text-light-on-primary border border-gold/30 flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
                     <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
-                      17:00
+                      13:00 - 14:00
                     </span>
-                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container"}>
-                      Prize Distribution, Awards &amp; Closing Ceremony
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      Lunch For Players
                     </span>
                   </div>
+
+                      <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      20:00
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      Last Match Commence Of Day 4.
+                    </span>
+                  </div>
+
+
+
+                </div>
+              </div>
+{/* //////////////////// */}
+
+  <div className={"flex flex-col gap-gutter-md"}>
+                <h3
+                  data-design-text-token={"headline-md"}
+                  className={"font-headline text-headline-md text-light-on-surface uppercase border-b border-light-outline-variant pb-gutter-xs"}
+                >
+                  SUNDAY 17 January 2027
+                </h3>
+
+             
+                <div className={"flex flex-col gap-gutter-sm"}>
+                  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      06:30+
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      Players Arrival &amp; Warm-Up
+                    </span>
+                  </div>
+
+
+                    <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      07:00
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      First Round Matches Commence (Singles).
+                    </span>
+                  </div>
+
+                  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      10:00 - 10:30
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      Snacks &amp; Refreshments for Players.
+                    </span>
+                  </div>
+
+                  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      13:00 - 14:00
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                      Lunch For Players
+                    </span>
+                  </div>
+
+                      <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      13:00
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+               Following the finals, a Special Interaction Session with Mr. Dragan Bukumirovic will be organised, featuring on-court tennis drills, followed by an interactive Parent–Player Engagement Session.
+
+The detailed schedule for these sessions, along with the Sports Presentation Ceremony, will be confirmed separately.
+
+The programme will conclude with High Tea for all invited guests, players, parents and participants.
+                    </span>
+                  </div>
+
+
+  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
+                    <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-40"}>
+                      Note : 
+                    </span>
+                    <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-surface"}>
+                     This is a tentative match schedule prepared for planning purposes. The schedule for positional and placement matches will be finalised after reviewing the total number of entries received in each category.
+
+The court allocation for each category is also subject to change, depending on scheduling requirements and tournament operations. Any changes will be communicated accordingly.
+                    </span>
+                  </div>
+             
+
+
+
                 </div>
               </div>
 
