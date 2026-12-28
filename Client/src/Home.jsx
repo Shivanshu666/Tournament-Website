@@ -654,17 +654,21 @@ export default function Home() {
                 <span className={"material-symbols-outlined text-title-md sm:text-title-lg"}>search</span>
               </button> */}
 
-              <a
-                href={"#academy-entry"}
-                data-component-id={"button-gold"}
-                data-component-type={"button"}
-                data-component-variant={"secondary"}
-                className={"inline-flex items-center justify-center gap-gutter-sm px-gutter-sm sm:px-gutter-md md:px-gutter-lg py-gutter-sm rounded bg-gold text-light-primary hover:bg-gold-bright transition-colors duration-state-change ease-state-change shrink-0"}
-              >
-                <span data-design-text-token={"label-lg"} className={"font-label text-label-sm sm:text-label-lg uppercase"}>
-                  Register Now
-                </span>
-              </a>
+            <a
+  href={"tel:9303537600"}
+  data-component-id={"button-gold"}
+  data-component-type={"button"}
+  data-component-variant={"secondary"}
+  className={"inline-flex items-center justify-center gap-gutter-sm px-gutter-sm sm:px-gutter-md md:px-gutter-lg py-gutter-sm rounded bg-gold text-light-primary hover:bg-gold-bright transition-colors duration-state-change ease-state-change shrink-0"}
+>
+  <span className={"material-symbols-outlined text-body-md"} aria-hidden={"true"}>
+    call
+  </span>
+
+  <span data-design-text-token={"label-lg"} className={"font-label text-label-sm sm:text-label-lg uppercase"}>
+    9303537600
+  </span>
+</a>
             </div>
           </div>
 
@@ -807,7 +811,7 @@ export default function Home() {
           <span className={"h-px flex-1 bg-light-on-primary-container/20"} aria-hidden={"true"} />
 
           <a
-            href="https://tennis-oxul4zalg-shivanshus-projects-22d1afa2.vercel.app/"
+            href={"#Events"}
             data-component-id={"button-previous"}
             data-component-type={"button"}
             data-component-variant={"ghost"}
@@ -3048,7 +3052,7 @@ We encourage players to compete with confidence, give their best and respect the
 
                     {/* Website Link CTA */}
                     <a
-                      href={"https://tennis-oxul4zalg-shivanshus-projects-22d1afa2.vercel.app/"}
+                      // href={"https://tennis-oxul4zalg-shivanshus-projects-22d1afa2.vercel.app/"}
                       target={"_blank"}
                       rel={"noreferrer"}
                       data-component-id={"button-gold"}
