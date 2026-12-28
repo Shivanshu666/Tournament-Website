@@ -673,7 +673,7 @@ export default function Home() {
   </span>
 
   <span data-design-text-token={"label-lg"} className={"font-label text-label-sm sm:text-label-lg uppercase"}>
-    9303537600
+    +919303537600
   </span>
 </a>
             </div>
@@ -3125,7 +3125,7 @@ export default function Home() {
                         Phone
                       </span>
                       <span className={"font-mono text-mono-sm text-light-on-surface font-semibold tabular-nums truncate"}>
-                        9303537600
+                        +91-9303537600
                       </span>
                     </div>
                   </a>
@@ -3234,7 +3234,7 @@ export default function Home() {
                     location_on
                   </span>
                   <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container"}>
-                    BSP Tennis Complex, Civic Center, Bhilai
+                    BSP Tennis Complex, Sector - 5, Bhilai
                   </span>
                 </div>
 
@@ -3317,7 +3317,7 @@ export default function Home() {
                   <span className={"material-symbols-outlined text-gold text-title-md"} aria-hidden={"true"}>
                     phone_in_talk
                   </span>
-                  <span>9303537600</span>
+                  <span>+91-9303537600</span>
                 </a>
                 <a href={"mailto:fsnlkonoiketennis@gmail.com"} className={"inline-flex items-center gap-gutter-xs font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors break-all"}>
                   <span className={"material-symbols-outlined text-gold text-title-md"} aria-hidden={"true"}>
@@ -3329,24 +3329,31 @@ export default function Home() {
                   <span className={"material-symbols-outlined text-gold text-title-md"} aria-hidden={"true"}>
                     calendar_today
                   </span>
-                  <span>13-17 jan., 2027</span>
+                  <span>13-17 January, 2027</span>
                 </span>
               </div>
 
               {/* Copyright & Credits */}
               <div className={"md:col-span-3 flex flex-col gap-gutter-xs"}>
                 <span data-design-text-token={"label-sm"} className={"font-label text-label-sm uppercase text-gold"}>
-                  Tournament
+                  Chhattisgarh State Championship Tennis Tournament 2027
                 </span>
                 <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container"}>
                   Made with ❤️ by FSNLKonoike Sport
                 </span>
-                <span data-design-text-token={"mono-sm"} className={"font-mono text-mono-sm text-light-on-primary-container"}>
-                  © THE FSNL - KONOIKE Sport Invitational Tennis Tournament 2025
-                </span>
-                <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container"}>
-                  Organized by DDBTA – Smriti Nagar Tennis Academy, Bhilai & Serve For Life Welfare Foundation, Bhilai
-                </span>
+             
+              <span
+  data-design-text-token={"body-md"}
+  className={"font-body text-body-md text-light-on-primary-container text-center"}
+>
+  Organized by DDBTA – Smriti Nagar Tennis Academy, Bhilai
+
+  <br />
+
+  <span className={"block text-center font-bold"}>&amp;</span>
+
+  Serve For Life Welfare Foundation, Bhilai
+</span>
               </div>
 
             </div>
