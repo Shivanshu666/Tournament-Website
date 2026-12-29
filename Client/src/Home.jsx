@@ -4290,159 +4290,159 @@ export default function Home() {
 
 
                     {/* TOURNAMENT DIRECTOR SECTION (Horizontal, Compact, Original Box Design + Gaps) */}
-          <section className={"bg-light-surface py-gutter-xl px-gutter-md md:px-page-margin"}>
-            <div className={"max-w-7xl mx-auto"}>
-              <article
-                className={
-                  "rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-md md:p-gutter-lg flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md lg:gap-gutter-lg"
-                }
-              >
-                {/* Left: Director Info Box (Original Highlighted Box Style) */}
-                <div
-                  className={
-                    "p-gutter-md rounded-md bg-light-primary-container text-light-on-primary border border-gold/30 flex items-center gap-gutter-sm shrink-0"
-                  }
-                >
-                  <span
-                    className={
-                      "w-10 h-10 rounded-full bg-gold text-light-primary flex items-center justify-center shrink-0"
-                    }
-                  >
-                   <span
-  className={
-    "w-10 h-10 rounded-full bg-white overflow-hidden flex items-center justify-center shrink-0 border border-gold/30"
-  }
->
-  <img
-    src={directorImg} // ya directorImg
-    alt={"Rachna Sharma – Tournament Director"}
-    className={"w-full h-full object-cover rounded-full"}
-  />
-</span>
-                  </span>
+       <section className={"bg-light-surface py-gutter-xl px-gutter-md md:px-page-margin"}>
+  <div className={"max-w-7xl mx-auto"}>
+    <article
+      className={
+        "rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-md md:p-gutter-lg flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md lg:gap-gutter-lg"
+      }
+    >
+      {/* Left: Director Info Box (Original Highlighted Box Style) */}
+      <div
+        className={
+          "p-gutter-md rounded-md bg-light-primary-container text-light-on-primary border border-gold/30 flex items-center gap-gutter-sm shrink-0"
+        }
+      >
+        <span
+          className={
+            "w-10 h-10 rounded-full bg-gold text-light-primary flex items-center justify-center shrink-0"
+          }
+        >
+          <span
+            className={
+              "w-10 h-10 rounded-full bg-white overflow-hidden flex items-center justify-center shrink-0 border border-gold/30"
+            }
+          >
+            <img
+              src={directorImg} // ya directorImg
+              alt={"Rachna Sharma – Tournament Director"}
+              className={"w-full h-full object-cover rounded-full"}
+            />
+          </span>
+        </span>
 
-                  <div className={"flex flex-col gap-0.5"}>
-                    <span
-                      data-design-text-token={"label-sm"}
-                      className={"font-label text-label-sm uppercase text-gold"}
-                    >
-                      Tournament Director
-                    </span>
-                    <h2
-                      data-design-text-token={"title-md"}
-                      className={"font-headline text-title-md text-light-on-primary leading-tight"}
-                    >
-                      Rachna Sharma
-                    </h2>
-                    <span
-                      data-design-text-token={"body-md"}
-                      className={"font-body text-body-sm md:text-body-md text-light-on-primary-container"}
-                    >
-                      DDBTA – Smriti Nagar Tennis Academy, Bhilai & <br />
-                      Serve For Life Welfare Foundation, Bhilai
-                    </span>
-                  </div>
-                </div>
+        <div className={"flex flex-col gap-0.5"}>
+          <span
+            data-design-text-token={"label-sm"}
+            className={"font-label text-label-sm uppercase text-gold"}
+          >
+            Tournament Director
+          </span>
+          <h2
+            data-design-text-token={"title-md"}
+            className={"font-headline text-title-md text-light-on-primary leading-tight"}
+          >
+            Rachna Sharma
+          </h2>
+          <span
+            data-design-text-token={"body-md"}
+            className={"font-body text-body-sm md:text-body-md text-light-on-primary-container"}
+          >
+            DDBTA – Smriti Nagar Tennis Academy, Bhilai & <br />
+            Serve For Life Welfare Foundation, Bhilai
+          </span>
+        </div>
+      </div>
 
-                {/* Right: 3 Contact Boxes Side-by-Side with Proper Gaps */}
-                <div className={"grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm flex-1 lg:max-w-4xl"}>
+      {/* Right: 3 Contact Boxes Side-by-Side with Proper Gaps */}
+      <div className={"grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm flex-1 lg:max-w-4xl"}>
 
-                  {/* 1. Phone Box */}
-                  <a
-                    href={"tel:9303537600"}
-                    className={
-                      "p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-gold flex items-center gap-gutter-sm transition-colors duration-state-change ease-state-change"
-                    }
-                  >
-                    <span
-                      className={
-                        "w-9 h-9 rounded-md bg-light-primary-container border border-gold/30 flex items-center justify-center text-gold shrink-0"
-                      }
-                    >
-                      <span className={"material-symbols-outlined text-title-md"} aria-hidden={"true"}>
-                        phone_in_talk
-                      </span>
-                    </span>
-                    <div className={"flex flex-col min-w-0"}>
-                      <span
-                        data-design-text-token={"label-sm"}
-                        className={"font-label text-label-sm uppercase text-light-secondary"}
-                      >
-                        Phone
-                      </span>
-                      <span className={"font-mono text-mono-sm text-light-on-surface font-semibold tabular-nums truncate"}>
-                        +91 9303537600
-                      </span>
-                    </div>
-                  </a>
+        {/* 1. Phone Box */}
+        <a
+          href={"tel:9303537600"}
+          className={
+            "p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-gold flex items-center gap-gutter-sm transition-colors duration-state-change ease-state-change"
+          }
+        >
+          <span
+            className={
+              "w-9 h-9 rounded-md bg-light-primary-container border border-gold/30 flex items-center justify-center text-gold shrink-0"
+            }
+          >
+            <span className={"material-symbols-outlined text-title-md"} aria-hidden={"true"}>
+              phone_in_talk
+            </span>
+          </span>
+          <div className={"flex flex-col min-w-0"}>
+            <span
+              data-design-text-token={"label-sm"}
+              className={"font-label text-label-sm uppercase text-light-secondary"}
+            >
+              Phone
+            </span>
+            <span className={"font-mono text-mono-sm text-light-on-surface font-semibold tabular-nums truncate"}>
+              +91 9303537600
+            </span>
+          </div>
+        </a>
 
-                  {/* 2. Email Box */}
-                  <a
-                    href={"mailto:fsnlkonoiketennis@gmail.com"}
-                    className={
-                      "p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-gold flex items-center gap-gutter-sm transition-colors duration-state-change ease-state-change"
-                    }
-                  >
-                    <span
-                      className={
-                        "w-9 h-9 rounded-md bg-light-primary-container border border-gold/30 flex items-center justify-center text-gold shrink-0"
-                      }
-                    >
-                      <span className={"material-symbols-outlined text-title-md"} aria-hidden={"true"}>
-                        mail
-                      </span>
-                    </span>
-                    <div className={"flex flex-col min-w-0"}>
-                      <span
-                        data-design-text-token={"label-sm"}
-                        className={"font-label text-label-sm uppercase text-light-secondary"}
-                      >
-                        Email
-                      </span>
-                      <span
-                        data-design-text-token={"body-xl"}
-                        className={"font-body text-body-xs text-light-on-surface truncate"}
-                      >
-                        fsnlkonoiketennis@gmail.com
-                      </span>
-                    </div>
-                  </a>
+        {/* 2. Email Box */}
+        <a
+          href={"mailto:fsnlkonoiketennis@gmail.com"}
+          className={
+            "p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-gold flex items-center gap-gutter-sm transition-colors duration-state-change ease-state-change"
+          }
+        >
+          <span
+            className={
+              "w-9 h-9 rounded-md bg-light-primary-container border border-gold/30 flex items-center justify-center text-gold shrink-0"
+            }
+          >
+            <span className={"material-symbols-outlined text-title-md"} aria-hidden={"true"}>
+              mail
+            </span>
+          </span>
+          <div className={"flex flex-col min-w-0"}>
+            <span
+              data-design-text-token={"label-sm"}
+              className={"font-label text-label-sm uppercase text-light-secondary"}
+            >
+              Email
+            </span>
+            <span
+              data-design-text-token={"body-xl"}
+              className={"font-body text-[12px] lg:text-[12px] xl:text-sm text-light-on-surface whitespace-nowrap tracking-tight leading-none"}
+            >
+              fsnlkonoiketennis@gmail.com
+            </span>
+          </div>
+        </a>
 
-                  {/* 3. WhatsApp Box */}
-                  <a
-                    href={"https://wa.me/919303537600"}
-                    target={"_blank"}
-                    rel={"noreferrer"}
-                    className={
-                      "p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-gold flex items-center gap-gutter-sm transition-colors duration-state-change ease-state-change"
-                    }
-                  >
-                    <span
-                      className={
-                        "w-9 h-9 rounded-md bg-light-primary-container border border-gold/30 flex items-center justify-center text-gold shrink-0"
-                      }
-                    >
-                      <span className={"material-symbols-outlined text-title-md"} aria-hidden={"true"}>
-                        chat
-                      </span>
-                    </span>
-                    <div className={"flex flex-col min-w-0"}>
-                      <span
-                        data-design-text-token={"label-sm"}
-                        className={"font-label text-label-sm uppercase text-light-secondary"}
-                      >
-                        WhatsApp
-                      </span>
-                      <span className={"font-mono text-mono-sm text-light-on-surface font-semibold tabular-nums truncate"}>
-                       +91 9303537600
-                      </span>
-                    </div>
-                  </a>
+        {/* 3. WhatsApp Box */}
+        <a
+          href={"https://wa.me/919303537600"}
+          target={"_blank"}
+          rel={"noreferrer"}
+          className={
+            "p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-gold flex items-center gap-gutter-sm transition-colors duration-state-change ease-state-change"
+          }
+        >
+          <span
+            className={
+              "w-9 h-9 rounded-md bg-light-primary-container border border-gold/30 flex items-center justify-center text-gold shrink-0"
+            }
+          >
+            <span className={"material-symbols-outlined text-title-md"} aria-hidden={"true"}>
+              chat
+            </span>
+          </span>
+          <div className={"flex flex-col min-w-0"}>
+            <span
+              data-design-text-token={"label-sm"}
+              className={"font-label text-label-sm uppercase text-light-secondary"}
+            >
+              WhatsApp
+            </span>
+            <span className={"font-mono text-mono-sm text-light-on-surface font-semibold tabular-nums truncate"}>
+              +91 9303537600
+            </span>
+          </div>
+        </a>
 
-                </div>
-              </article>
-            </div>
-          </section>
+      </div>
+    </article>
+  </div>
+</section>
 
           
 
