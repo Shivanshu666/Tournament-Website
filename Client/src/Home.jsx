@@ -2922,20 +2922,7 @@ export default function Home() {
       </div>
     </div>
 
-       <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
-      <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-         13:00 - 14:00
-      </span>
-      <div className={"flex flex-wrap items-center gap-2"}>
-        <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-       Lunch for Players, Coaches and Staff (staggered as per coupons)
-
-
-        </span>
-      
-      </div>
-    </div>
-
+   
     {/* Women's Singles */}
    
 
