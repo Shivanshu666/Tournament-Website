@@ -2285,7 +2285,7 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-         Day 1: First Round Matches Commence.
+         Day 1: First Round Match Commence.
 
         </span>
       
@@ -2456,19 +2456,7 @@ export default function Home() {
       </div>
     </div>
 
-     <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
-      <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-         13:00 - 14:00
-      </span>
-      <div className={"flex flex-wrap items-center gap-2"}>
-        <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-       Lunch for Players, Coaches and Staff (staggered as per coupons)
-
-
-        </span>
-      
-      </div>
-    </div>
+ 
 
 
       <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
@@ -2487,11 +2475,11 @@ export default function Home() {
 
       <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
       <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-        Starting at  19:30
+         19:30
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          	Day 1 : Last match commence
+          	Day 1 : Last Match Commence
         </span>
       
       </div>
@@ -2528,7 +2516,7 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-         Day 2: First Round Matches Commence.
+         Day 2: First Match Commence.
 
         </span>
       
@@ -2700,19 +2688,7 @@ export default function Home() {
     </div>
 
 
-       <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
-      <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-         13:00 - 14:00
-      </span>
-      <div className={"flex flex-wrap items-center gap-2"}>
-        <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-       Lunch for Players, Coaches and Staff (staggered as per coupons)
-
-
-        </span>
-      
-      </div>
-    </div>
+   
 
   
       <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
@@ -2721,7 +2697,7 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          	Evening snacks for Players, Coaches, Staff Members
+          	Evening Snacks for Players, Coaches, Staff Members
 
 
         </span>
@@ -2732,11 +2708,11 @@ export default function Home() {
 
         <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
       <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-        Starting at  19:30
+        19:30
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          	Day 2 : Last match commence
+          	Day 2 : Last Match Commence
         </span>
       
       </div>
@@ -2774,7 +2750,7 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-         Day 3: First Round Matches Commence.
+         Day 3: First Match Commence.
 
         </span>
       
@@ -2969,7 +2945,7 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          	Evening snacks for Players, Coaches, Staff Members
+          	Evening Snacks for Players, Coaches, Staff Members
 
 
         </span>
@@ -3018,11 +2994,11 @@ export default function Home() {
     
     <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
       <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-        Starting at  19:30
+        20:30
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          	Day 3 : Last match commence
+          	Day 3 : Last Match Commence
         </span>
       
       </div>
@@ -3057,11 +3033,11 @@ export default function Home() {
 
  <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
       <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-        Starting at 07:00
+        07:00
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-         Day 4: First Round Matches Commence.
+         Day 4: First Match Commence.
 
         </span>
       
@@ -3269,19 +3245,6 @@ export default function Home() {
     </div>
 
 
-       <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
-      <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-         13:00 - 14:00
-      </span>
-      <div className={"flex flex-wrap items-center gap-2"}>
-        <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-       Lunch for Players, Coaches and Staff (staggered as per coupons)
-
-
-        </span>
-      
-      </div>
-    </div>
 
      {/* U8 */}
     <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
@@ -3364,11 +3327,11 @@ export default function Home() {
 
     <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
       <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-        Starting at  19:30
+         20:30
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          	Day 4 : Last match commence
+          	Day 4 : Last Match Commence
         </span>
       
       </div>
@@ -3406,7 +3369,7 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-         First Matches Commence.
+         First Match Commence.
 
         </span>
       
@@ -3648,19 +3611,7 @@ export default function Home() {
     </div>
 
 
-       <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
-      <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-         13:00 - 14:00
-      </span>
-      <div className={"flex flex-wrap items-center gap-2"}>
-        <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-       Lunch for Players, Coaches and Staff (staggered as per coupons)
-
-
-        </span>
-      
-      </div>
-    </div>
+     
 
         <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
       <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
@@ -3668,77 +3619,13 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          	Final match commence
+          	Final Match/es Commence.
         </span>
       
       </div>
     </div>
 
-      <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
-      <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-        16:00 - 17:00
-      </span>
-      <div className={"flex flex-wrap items-center gap-2"}>
-        <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          	Master Class Tennis Clinic 'The Winning Mindset'
-        </span>
-      
-      </div>
-    </div>
-
- <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
-      <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-        17:00 - 17:30
-      </span>
-      <div className={"flex flex-wrap items-center gap-2"}>
-        <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          	Hit Out & Rally Challenge
-
-        </span>
-      
-      </div>
-    </div>
-
-     <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
-      <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-        17:40 - 18:00
-      </span>
-      <div className={"flex flex-wrap items-center gap-2"}>
-        <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          	Networking & Dedicated Photo Session
-
-        </span>
-      
-      </div>
-    </div>
-
-      <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
-      <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-        18:00 - 18:30
-      </span>
-      <div className={"flex flex-wrap items-center gap-2"}>
-        <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          Fireside Chat - Interactive session
-
-
-        </span>
-      
-      </div>
-    </div>
-
-       <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
-      <span className={"font-mono text-mono-sm md:text-title-md font-semibold text-gold tabular-nums shrink-0 sm:w-48"}>
-        18:45
-      </span>
-      <div className={"flex flex-wrap items-center gap-2"}>
-        <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          Awards Ceremony to be followed by High Tea
-
-
-        </span>
-      
-      </div>
-    </div>
+   
 
     {/* Special Session & Closing Note */}
     <div className={"p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col sm:flex-row sm:items-center gap-gutter-xs sm:gap-gutter-lg"}>
@@ -4708,7 +4595,7 @@ export default function Home() {
               {/* Copyright & Credits */}
               <div className={"md:col-span-3 flex flex-col gap-gutter-xs"}>
                 <span data-design-text-token={"label-sm"} className={"font-label text-label-sm uppercase text-gold"}>
-                 FSNL–KONOIKE Sport Chhattisgarh State Championship Tennis Tournament 2027
+                 FSNL–KONOIKE Chhattisgarh State Championship Tennis Tournament 2027
                 </span>
                 <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container"}>
                   Made with ❤️ by FSNLKonoike Sport
