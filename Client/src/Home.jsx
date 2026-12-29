@@ -2605,7 +2605,7 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          Morning Snacks for Players, Coaches, Staff Members.
+          Morning Snacks for Players, Coaches & Staff Members.
         </span>
       </div>
     </div>
@@ -2697,7 +2697,7 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          	Evening Snacks for Players, Coaches, Staff Members
+          	Evening Snacks for Players, Coaches & Staff Members.
 
 
         </span>
@@ -2834,7 +2834,7 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          Morning Snacks for Players, Coaches, Staff Members.
+          Morning Snacks for Players, Coaches & Staff Members.
 
 
         </span>
@@ -2932,7 +2932,7 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          	Evening Snacks for Players, Coaches, Staff Members
+          Evening Snacks for Players, Coaches & Staff Members.
 
 
         </span>
@@ -3127,7 +3127,7 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          Morning Snacks for Players, Coaches, Staff Members.
+          Morning Snacks for Players, Coaches & Staff Members.
 
 
         </span>
@@ -3258,7 +3258,7 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          	Evening snacks for Players, Coaches, Staff Members
+          	Evening Snacks for Players, Coaches & Staff Members.
 
 
         </span>
@@ -3515,7 +3515,7 @@ export default function Home() {
       </span>
       <div className={"flex flex-wrap items-center gap-2"}>
         <span data-design-text-token={"body-md"} className={"font-body text-body-md font-semibold text-light-on-surface"}>
-          Morning Snacks for Players, Coaches, Staff Members.
+          Morning Snacks for Players, Coaches & Staff Members.
 
 
         </span>
