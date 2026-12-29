@@ -4689,7 +4689,7 @@ export default function Home() {
                   <span className={"material-symbols-outlined text-gold text-title-md"} aria-hidden={"true"}>
                     phone_in_talk
                   </span>
-                  <span>+91-9303537600</span>
+                  <span>+91 9303537600</span>
                 </a>
                 <a href={"mailto:fsnlkonoiketennis@gmail.com"} className={"inline-flex items-center gap-gutter-xs font-body text-body-md text-light-on-primary-container hover:text-light-on-primary transition-colors break-all"}>
                   <span className={"material-symbols-outlined text-gold text-title-md"} aria-hidden={"true"}>
@@ -4708,7 +4708,7 @@ export default function Home() {
               {/* Copyright & Credits */}
               <div className={"md:col-span-3 flex flex-col gap-gutter-xs"}>
                 <span data-design-text-token={"label-sm"} className={"font-label text-label-sm uppercase text-gold"}>
-                  Chhattisgarh State Championship Tennis Tournament 2027
+                 FSNL–KONOIKE Sport Chhattisgarh State Championship Tennis Tournament 2027
                 </span>
                 <span data-design-text-token={"body-md"} className={"font-body text-body-md text-light-on-primary-container"}>
                   Made with ❤️ by FSNLKonoike Sport
