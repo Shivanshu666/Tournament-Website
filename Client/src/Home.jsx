@@ -4371,7 +4371,7 @@ export default function Home() {
                         Phone
                       </span>
                       <span className={"font-mono text-mono-sm text-light-on-surface font-semibold tabular-nums truncate"}>
-                        +91-9303537600
+                        +91 9303537600
                       </span>
                     </div>
                   </a>
@@ -4400,8 +4400,8 @@ export default function Home() {
                         Email
                       </span>
                       <span
-                        data-design-text-token={"body-md"}
-                        className={"font-body text-body-sm text-light-on-surface truncate"}
+                        data-design-text-token={"body-xl"}
+                        className={"font-body text-body-xs text-light-on-surface truncate"}
                       >
                         fsnlkonoiketennis@gmail.com
                       </span>
@@ -4434,7 +4434,7 @@ export default function Home() {
                         WhatsApp
                       </span>
                       <span className={"font-mono text-mono-sm text-light-on-surface font-semibold tabular-nums truncate"}>
-                        9303537600
+                       +91 9303537600
                       </span>
                     </div>
                   </a>
